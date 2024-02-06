@@ -10,6 +10,6 @@ My Webpage
 <h1>This is My First Webpage</h1>
 I am a genius
 <img width="75%" src="image.jpg">
-<img src="LuffyxZoro.jpg">
+<img src="anime.jpg">
 </body>
 
